@@ -1,0 +1,50 @@
+How do you concatenate two strings in Python?  str1 + str2
+What is the purpose of the __dict__ attribute in Python?  To store the attributes of an object
+How do you create a dictionary using a comprehension in Python? {key: value for key, value in iterable}
+How do you create a multiline string in Python? """This is a multiline string"""
+How do you convert a floating-point number to an integer in Python? int(number)
+How do you convert a list of strings to a single string in Python?  "".join(list)
+What is the output of the following code?
+x = [1, 2, 3, 4]
+y = filter(lambda a: a % 2 == 0, x)
+print(list(y))
+
+ANS :  [2, 4]
+What is the purpose of the enumerate() function in Python? To get the index and value of each item in an iterable
+How do you check if a key is present in a dictionary?  key in dictionary
+How do you find the length of a list in Python?  len(list)
+What is the purpose of the max() function in Python?  To find the maximum value in a list
+What is the output of the following code?
+x = "Hello"
+print(x[1:4])
+
+ANS: "ell"
+ 
+What is a variable in Python? A location in memory to store data
+What is the output of the following code?
+x = 5
+y = 2
+print(x // y)
+ANS: 2
+
+What is the correct way to check if a variable is of a specific type in Python?
+ANS:  isinstance(var, int)
+
+How do you convert a string to an integer in Python?  int(string)
+What is the scope of a global variable in Python? Limited to the module it is defined in
+What does the type() function return in Python? The type of the variable
+What is the output of the following code?
+x = 10
+y = 5
+z = x + y
+print(z)
+ANS: 15
+Which of the following data types is immutable in Python? Tuple
+How do you swap the values of two variables in Python without using a third variable?  x, y = y, x
+Which of the following is a valid variable name in Python?   my_variable
+What is the correct way to comment a single line in Python? # This is a comment
+Which of the following is the correct way to create a variable in Python? x = 4
+
+
+
+
