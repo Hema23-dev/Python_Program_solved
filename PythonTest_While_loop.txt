@@ -1,0 +1,102 @@
+What does the following Python code do?
+count = 0
+while count < 5:
+   print("Count:", count)
+   count += 1
+   if count == 3:
+       continue
+   print("After Continue")
+
+Ans: Prints "Count: 0" to "Count: 4" without "After Continue" after "Count: 2"
+
+
+How can you iterate over the items of a list using a while loop?
+
+ans: Use the range function with the length of the list.
+
+In Python, can a while loop be used to iterate over a dictionary directly?
+
+Ans: Yes - While loops can be used to iterate over the keys of a dictionary.
+
+In Python, how can you emulate the behavior of a break statement inside a while loop without using bre
+Ans: Raise a custom exception
+
+In Python, can a while loop have multiple else blocks?
+Ans: No
+
+What is the purpose of the assert statement in a while loop?
+Ans: To check if a condition is true and raise an error if not.
+
+What is the purpose of the else clause in a while loop?
+Ans: I t runs if the loop completes without encountering a break statements
+
+How does the while-else construct work in Python?
+Ans:  The else block runs if the loop completes without encountering a break statement.
+
+What is the purpose of the continue statement in a while loop?
+Ans: Skips the remaining code in the loop and moves to the next iteration.
+
+What is the output of the following Python code?
+num = 2
+while num < 10:
+   print(num, end=" ")
+   num **= 2
+
+Ans:  Prints powers of 2 from 2 to 9.
+
+What is the basic syntax of a while loop in Python?
+Ans: while (condition):
+
+What does the following Python code do?
+x = 1
+while x < 6:
+    if x == 4:
+        x += 1
+        continue  
+    print(x, end=" ")
+    x += 1
+
+Ans: Prints numbers in the range [1, 6) with a skip for 4.
+
+What does the following Python code do?
+num = 10
+while num > 0:
+    if num % 2 == 0:
+        print(num, end=" ")
+    num -= 1  
+
+Ans: Prints even numbers in reverse order from 10 to 1.
+
+What is the output of the following Python code?
+count = 0
+while count < 3:
+   print("Hello")
+   count += 1
+else:
+   print("Else block")
+
+Ans: Prints "Hello" three times and then prints "Else block."
+
+What is the purpose of the locals() function in a while loop? Ans : To access local variables of the loop.
+
+How can you write a loop in Python that executes its body at least once?
+Ans: Use a while loop with the condition always True and a break to exit inside the loop.
+
+Which of the following statements is used to increment a variable within a while loop?
+Ans: +=
+
+How can you avoid an infinite loop?
+Ans: By providing a valid exit condition.
+
+How many times will a while loop with the condition True run?
+Ans: Infinite times
+
+How does a while loop differ from a for loop?
+Ans: While loops have entry-controlled flow, for loops have exit-controlled flow.
+
+
+
+
+
+
+
