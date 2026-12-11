@@ -1,0 +1,74 @@
+Which of the following is true about lists in Python?
+Ans: Lists are dynamic sized arrays, Lists store references at items contiguous locations, A list can contain elements of different types.
+
+What are strings in Python?
+Ans: Arrays of bytes representing Unicode characters
+
+What does the string method .join() do in Python?
+Ans: Concatenates a list of strings into one string
+
+Which method can be used to handle strings with both single and double quotes simultaneously in Python?
+Ans: Using triple quotes
+
+How can you print a string without resolving escape sequences in Python?
+Ans: By using the repr() function
+
+What is the primary reason that updating or deleting characters from a string in Python is not allowed?
+Ans: Python strings are immutable data types
+
+
+What is the purpose of the find() function in Python strings?
+Ans: It returns the position of the first occurrence of a substring within a string.
+In Python, the find() method is used to search for a substring within a string. It returns the index of the first occurrence of the substring. If the substring is not found, it returns -1.
+
+Example :
+
+text = "Hello, World!"
+index = text.find("World")
+print(index)        # Output: 7
+
+What does the startswith() function in Python do?
+
+Ans: It returns true if the string starts with a specified prefix.
+
+
+What does the title() method do in Python strings?
+Ans: It converts the first letter of every word to uppercase and others to lowercase.
+
+
+What is the time complexity of the find() function in Python?
+Ans: O(n) - For a string of length n and a substring of length m, the find() method compares each possible starting position in the string where the substring could fit, and checks for a match. If no match is found, it will continue until the end of the string.
+Therefore the time complexity for find() in O(n) where n is the length of the string.
+
+What does the count() function in Python do?
+Ans: It counts the occurrences of a specified substring within a string.
+
+What does the isalpha() function in Python return?
+Ans: rue if all characters in the string are alphabets, else False.
+
+What does the strip() method do in Python?
+Ans: Deletes all the leading and trailing characters mentioned in its argument.
+Example: text = "   Hello, World!   "
+result = text.strip()
+print(result)  # Output: "Hello, World!"
+
+text = "///Hello, World!///"
+result = text.strip("/")
+print(result)  # Output: "Hello, World!"
+
+Which method is best suited to replace all tab characters with whitespace using the given tab size?
+Ans: expandtabs()
+
+Which method is used to create a Regex object in Python?
+Ans: re.compile() - re.compile() function compiles a regular expression pattern into a Regex object, which can be used for matching and searching efficiently.
+
+What is the purpose of the translate() function in Python?
+Ans: It is used to swap the string elements mapped with the help of maketrans(). -> translate() function modifies a string based on a translation table created using maketrans().
+
+
+
+
+
+ 
+
+
