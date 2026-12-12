@@ -1,0 +1,81 @@
+What is the output of the following program?
+tup = (1, 2, 3, 4) 
+tup.append( (5, 6, 7) ) 
+print(len(tup)) 
+
+Ans: Error - In this case, an exception will be thrown as tuples are immutable and don’t have an append method
+
+What is the output of the following program?
+tup = {} 
+tup[(1,2,4)] = 8
+tup[(4,2,1)] = 10
+tup[(1,2)] = 12
+sum1 = 0
+for k in tup: 
+	sum1 += tup[k] 
+print(len(tup) + sum1) 
+
+Ans: 33
+
+What is the output of the following program?
+tup1 = (1, 2, 4, 3) 
+tup2 = (1, 2, 3, 4) 
+print(tup1 < tup2) 
+
+Ans: False -> In this case elements will be compared one by one. So, when it compares 4 with 3 it will return False
+
+What is the output of the following program?
+tup = (1, 2, 3) 
+print(2 * tup) 
+
+Ans: (1, 2, 3, 1, 2, 3)
+
+What is the output of the following program?
+tup=("Check")*3
+print(tup) 
+
+Ans: CheckCheckCheck
+
+What is the output of the following program?
+s = 'geeks' 
+a, b, c, d, e = s 
+b = c = '*'
+s = (a, b, c, d, e) 
+print(s) 
+
+Ans: (‘g’, ‘*’, ‘*’, ‘k’, ‘s’)
+A tuple is created as T = (‘g’, ‘e’, ‘e’, ‘k’, ‘s’), then it is unpacked into a, b, c, d and e, mapping from ‘g’ to a and ‘s’ to e. b and c which are both ‘e’ are equal to ‘*’ and then the existing tuple is replaced by packing a, b, c, d and e into a tuple T.
+
+What is the output of the following program?
+tup = (2e-04, True, False, 8, 1.001, True)
+val = 0
+for x in tup:
+    val += int(x)
+print(val)
+
+Ans: 11
+Integer value of 2e-04(0.0002) is 0, True holds a value 1 and False a 0, integer value of 1.001 is 1. Thus total 0 + 1 + 0 + 8 + 1 + 1 = 11.
+
+What is the output of the following program?
+li = [3, 1, 2, 4] 
+tup = ('A', 'b', 'c', 'd') 
+li.sort() 
+counter = 0
+for x in tup: 
+	li[counter] += int(x) 
+	counter += 1
+	break
+print(li) 
+
+ValueError
+
+
+
+
+
+
+
+
+
+
+
