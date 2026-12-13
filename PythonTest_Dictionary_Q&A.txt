@@ -1,0 +1,255 @@
+What will be the output of the following code?
+d = {'a': 5, 'b': 10}
+d['a'] = 15
+print(d)
+
+Ans: {'a': 15, 'b': 10}
+
+Find the output of the following program:
+d = dict() 
+for x in enumerate(range(2)): 
+	d[x[0]] = x[1] 
+	d[x[1]+7] = x[0] 
+print(d) 
+
+Ans: {0: 0, 7: 0, 1: 1, 8: 1}
+Explain: enumerate() will return a tuple, the loop will have x = (0, 0), (1, 1). Thus D[0] = 0, D[1] = 1, D[0 + 7] = D[7] = 0 and D[1 + 7] = D[8] = 1.
+Note: Dictionary is unordered, so the sequence of the key-value pair may differ in each output.
+
+Find the output of the following program:
+d1 = {'GFG' : 1, 'Google' : 2, 'GFG1' : 3} 
+print(d1['GFG'])
+
+Ans: 1 -> The key 'GFG' exists in the dictionary and maps to value 1, so d1['GFG'] outputs 1.
+
+Find the output of the following program:
+d = {} 
+
+def addTodict(country): 
+	if country in d: 
+		d[country] += 1
+	else: 
+		d[country] = 1
+
+addTodict('China') 
+addTodict('Japan') 
+addTodict('china') 
+
+print (len(d))
+
+Ans: 3 ->
+Explain: The task of “len” function is to return the number of keys in a dictionary. Here 3 keys are added to the dictionary “country” using the “addToCounter” function. The keys to a dictionary are case sensitive.
+
+
+
+Find the output of the following program:
+d = {1:'1', 2:'2', 3:'3'} 
+del d[1] 
+d[1] = '10'
+del d[2] 
+print (len(d) )
+
+Ans: 2 -> The task of the ‘del’ function is to remove key-value pairs from a dictionary. Initially the size of the given dictionary was 3. Then the key value pair for key 1 is first removed and then added back with a new value. Then the key value pair for key 2 is removed. So, finally the size of the dictionary is 2.
+
+
+Find the output of the following program:
+
+a ={} 
+a['a']= 1
+a['b']=[2, 3, 4] 
+print(a) 
+
+Ans: {'a': 1, 'b': [2, 3, 4]}
+Explain: Mutable members can be used as the values of the dictionary but they cannot be used as the keys of the dictionary
+
+Find the output of the following program:
+
+d = {1:'A', 2:'B', 3:'C'} 
+del d[1] 
+d[1] = 'D'
+del d[2] 
+print(len(d)) 
+
+Ans: 2 -> After the key-value pair of 1:’A’ is deleted, the key-value pair of 1:’D’ is added.
+
+
+Find the output of the following program:
+a = {} 
+a[1] = 1
+a['1'] = 2
+a[1]= a[1]+1
+count = 0
+for i in a: 
+	count += a[i] 
+print(count) 
+
+Ans: 4 -> The above piece of code basically finds the sum of the values of keys.
+
+Find the output of the following program:
+d ={1:"geek", 2:"for", 3:"geeks"} 
+del d
+
+Ans: del deletes the entire dictionary -> del deletes the entire dictionary and any further attempt to access it will throw an error.
+
+
+Find the output of the following program:
+d = {"geek":10, "for":45, "geeks": 90} 
+print("geek" in d) 
+
+Ans: True -> in is used to check the key exist in the dictionary or not.
+
+
+Find the output of the following program:
+d1 = {"john":40, "peter":45} 
+d2 = {"john":466, "peter":45} 
+print (d1 > d2) 
+
+Ans: TypeError -> The ‘>’ operator is not supported between instances of two dictionaries in Python 3.
+
+
+Find the output of the following program:
+d = {} 
+d[(1,2,4)] = 8
+d[(4,2,1)] = 10
+d[(1,2)] = 12
+
+sum = 0
+for k in d: 
+	sum += d[k] 
+
+print (len(d) + sum)
+
+Ans: 33
+
+
+Find the output of the following program:
+d = {'GFG' : 1, 
+		'Facebook' : 2, 
+		'Google' : 3
+		} 
+for (key, values) in d.items(): 
+	print(key, values, end = " ") 
+
+Ans: GFG 1 Facebook 2 Google 3
+
+Find the output of the following program:
+d = dict() 
+d['key1'] = {'key1' : 44, 'key2' : 566} 
+d['key2'] = [1, 2, 3, 4] 
+for (key, values) in d.items(): 
+	print(values, end = "") 
+
+Ans: {'key1': 44, 'key2': 566}[1, 2, 3, 4] -> {'key1': 44, 'key2': 566}[1, 2, 3, 4]
+
+Find the output of the following program:
+d1 = {'Google' : 1, 
+			'Facebook' : 2, 
+			'Microsoft' : 3
+			} 
+d2 = {'GFG' : 1, 
+			'Microsoft' : 2, 
+			'Youtube' : 3
+			} 
+d1.update(d2); 
+for key, values in d1.items(): 
+	print(key, values , end=" ") 
+
+ans: Google 1 Facebook 2 Microsoft 2 GFG 1 Youtube 3 -> dictionary1.update(dictionary2) is used to update the entries of dictionary1 with entries of dictionary2. If there are same keys in two dictionaries, then the value in the second dictionary is used.
+
+Find the output of the following program:
+d = {'GFG' : 'geeksforgeeks.org', 
+			'google' : 'google.com', 
+			'facebook' : 'facebook.com'
+			} 
+del d['google']; 
+for key, values in d.items(): 
+	print(key, end=" ") 
+d.clear(); 
+for key, values in d.items(): 
+	print(key) 
+del d; 
+for key, values in d.items(): 
+	print(key) 
+
+Ans: GFG facebook , NameError: name 'dictionary' is not defined -> The statement: del dictionary; removes the entire dictionary, so iterating over a deleted dictionary throws a runtime error as follows:
+
+
+Which of the following is FALSE about dictionary?
+Ans: The keys of a dictionary can be accessed using values -> The values of a dictionary can be accessed using keys but the keys of a dictionary can’t be accessed using values.
+
+Find the output of the following program:
+a = {'geeks' : 1, 'gfg' : 2} 
+b = {'geeks' : 2, 'gfg' : 1} 
+print (a == b) 
+
+Ans: False -> If two dictionary are the same it returns true, otherwise it returns false.
+
+
+Find the output of the following program:
+dict ={} 
+print (all(dict)) 
+
+Ans: True 
+Explain : The all() method returns:
+
+True – If all elements in an iterable are true ot iterable is empty.
+False – If any element in an iterable is false.
+
+
+Find the output of the following program:
+a = {} 
+a.fromkeys(['a', 'b', 'c', 'd'], 98) 
+print (a) 
+
+Ans: { }
+Explanation
+
+fromkeys() method returns a new dictionary but does not modify the original dictionary a, so print(a) outputs { } (empty dictionary).
+
+Find the output of the following program:
+d = {1: [1, 2, 3], 2: (4, 6, 8)}
+d[1].append(4)
+print(d[1], end=" ")
+
+li = [d[2]]
+li.append(10)
+d[2] = tuple(li)
+print(d[2])
+
+Ans: [1, 2, 3, 4] ((4, 6, 8), 10)
+Explanation
+
+In the first part, d[1] is a list, so append(4) adds 4 to the list.
+
+In the second part, li = [d[2]] creates a list containing the entire tuple (4, 6, 8) as a single element. After li.append(10), the list becomes [(4, 6, 8), 10]. Converting it back using tuple(li) results in ((4, 6, 8), 10).
+
+
+Find the output of the following program:
+d = dict() 
+for i in range (3): 
+	for j in range(2): 
+		d[i] = j 
+print(d) 
+
+Ans: {0: 1, 1: 1, 2: 1}
+Explanation
+
+1st loop will give 3 values to i 0, 1 and 2. In the empty dictionary, valued are added and overwrited in j loop, for eg. D[0] = [0] becomes D[0] = 1, due to overwriting.
+
+
+Find the output of the following program:
+d = {1 : {'A' : {1 : "A"}, 2 : "B"}, 3 :"C", 'B' : "D", "D": 'E'} 
+print(d[d[d[1][2]]], end = " ") 
+print(d[d[1]["A"][2]]) 
+
+Ans: E Key Error
+Key-Value Indexing is used in the example above. D[1] = {‘A’ : {1 : “A”}, 2 : “B”}, D[1][2] = “B”, D[D[1][2]] = D[“B”] = “D” and D[“D”] = “E”. D[1] = {‘A’ : {1 : “A”}, 2 : “B”}, D[1][“A”] = {1 : “A”} and D[1][“A”][2] doesn’t exists, thus KeyError.
+
+Find the output of the following program:
+d = {1 : 1, 2 : '2', '1' : 1, '2' : 3} 
+d['1'] = 2
+print(d[d[d[str(d[1])]]])
+
+
+Ans: 3 -> The program evaluates keys step by step: d[1] → 1 → str(1) = '1' → d['1'] = 2 → d[2] = '2' → d['2'] = 3, so the final output is 3.
+
