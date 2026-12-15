@@ -1,0 +1,52 @@
+What is a function in Python?
+Ans: A block of code that performs a specific task.
+
+Which of the following keyword is used to define a function in Python?
+Ans: def - "def" keyword is used to define a function in Python
+
+What happens when a variable is defined inside a function and you attempt to access it from outside that function's body?
+Ans: Python raises a NameError because the variable exists only in the local scope.
+
+Which keyword allows an inner function to reassign a variable defined in its enclosing function?
+Ans: nonlocal - The 'nonlocal' keyword tells Python that a variable belongs to the nearest enclosing scope that is not global.
+
+If a function is defined to return a value but does not include a return statement, what will be the result?
+Ans: The function will return None -> If a Python function has no return statement, it automatically returns None.
+
+Which of the following statements about functions returning other functions is true?
+Ans: The returned function can access variables from the outer function -> In Python, functions can return other functions, and the returned function retains access to the outer function’s variables through closures.
+
+Which keyword is used in Python to create an anonymous function that can be defined in a single line without a name?
+Ans: lambda -> The "lambda" keyword is specifically used to create small, one-line anonymous functions
+
+Which type of argument uses a predefined value when no value is passed during a function call?
+Ans: Default Argument -> Default arguments use a predefined value when an argument is not provided during the function call.
+
+What is the primary difference between *args and **kwargs?
+Ans: *args collects positional arguments into a tuple, while **kwargs collects keyword arguments into a dictionary. -> *args groups extra positional inputs as a tuple, whereas **kwargs stores named (key=value) inputs as a dictionary.
+
+What is the output of the following program?
+def update_val(x):
+    x = x + 10
+
+num = 5
+update_val(num)
+print(num)
+
+Ans: 5 -> Because integers are immutable, passing them behaves like 'pass-by-value', leaving the original variable unchanged
+
+Analyze the recursive function below. What is the result of func(3)?
+def func(n):
+    if n <= 0:
+        return 0
+    return n + func(n - 1)
+Ans: 6 -> The calls are 3 + (2 + (1 + 0)), which sums up to 6.
+
+Which of the following correctly defines a function in Python?
+def add(a, b): return a + b
+
+Ans: Python uses the def keyword followed by the function name and parentheses. Option B is syntactically correct.
+
+
+What does the 'self' parameter represent when defining methods within a Python class?
+Ans: It is a naming convention representing the specific instance of the class. -> 'self' allows methods to access and modify attributes belonging to the specific object (instance) that called the method.
