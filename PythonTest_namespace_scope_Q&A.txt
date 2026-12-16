@@ -1,0 +1,98 @@
+What is the purpose of the __call__ method in Python?
+Ans: To make an instance callable
+
+In Python, what is the purpose of the property() function?
+Ans: To define a class property
+
+What is the purpose of the 'staticmethod' decorator in Python?
+Ans: To define a static method in a class
+
+How can you access a global variable from within a function in Python?
+Ans: Use the global keyword
+
+What is the purpose of the dir() function in Python?
+Ans: Returns a list of names in the current namespace
+
+What is the purpose of the threading module in Python?
+Ans: To create threads and implement multithreading
+
+What is the purpose of the functools.partial function in Python?
+Ans: To define a partial function
+
+In Python, what is the purpose of the super() function?
+Ans: To call a method in the parent class
+
+What is the purpose of the __all__ attribute in Python?
+Ans: To specify which names should be imported when using from module import *
+
+Which of the following is true regarding the __main__ block in Python?
+Ans: It is executed when the program is run as the main program
+
+Which of the following is not a valid variable name in Python?
+Ans: 1variable
+
+What is the purpose of the __file__ attribute in Python?
+Ans: To get the path of the module's source file
+
+What is the output of the following code?
+x = 10
+
+def func():
+   global x
+   x = 5
+   print(x)
+
+func()
+print(x)
+
+Ans: 5
+
+What is the primary purpose of namespaces in Python?
+Ans: To avoid naming conflicts and collisions
+
+Which of the following is an immutable data type in Python?
+Ans: Tuple
+
+What is the purpose of the nonlocal keyword in Python?
+Ans: To declare a variable as non-local
+
+What does the locals() function return in Python?
+Ans: All local variables
+
+What is the purpose of the __init__ method in Python classes?
+Ans: To initialize the class object
+
+How can you access the value of a variable from an outer (non-global) scope in Python?
+Ans: Using the nonlocal keyword
+
+What is the output of the following code?
+
+x = 10
+
+def func():
+   x = 5
+   print(x)
+
+func()
+
+Ans: 5
+
+What will happen if a variable with the same name is defined both locally and globally in Python?
+Ans: The local variable takes precedence
+
+What is a global namespace in Python?
+Ans: The namespace of a module
+
+Which of the following statements is true regarding the scope of a variable in Python?
+Ans: Local variables override global variables with the same name.
+
+What is the lifetime of a local variable in Python?
+Ans: Until the function it is defined in ends
+
+In Python, what is the scope of a variable declared inside a function?
+Ans: Local scope
+
+
+
+
+
