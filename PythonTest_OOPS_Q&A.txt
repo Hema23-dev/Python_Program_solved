@@ -1,0 +1,86 @@
+What is a class in Object Oriented Programming?
+Ans: A blueprint for creating objects - A class in Python serves as a blueprint for creating objects with shared attributes and behaviors.
+
+What is the role of the metaclass parameter in Python?
+Ans: To specify the metaclass of a class - The metaclass parameter specifies the metaclass used to create a class, allowing customization of class creation and behavior.
+
+In the context of encapsulation, what is the purpose of access modifiers in Python?
+Ans: To restrict access to certain components of an object - Access modifiers (like private, protected, and public) in Python are used to restrict access to certain components of an object, contributing to encapsulation.
+
+
+What is dynamic polymorphism in OOP?
+Ans: The ability to provide a single interface for different types at runtime - Dynamic polymorphism allows a single interface to be used for different types, and the specific method implementation is determined at runtime.
+
+What is the primary purpose of multiple inheritance in OOP?
+Ans: To allow a class to inherit from more than one superclass - Multiple inheritance allows a class to inherit attributes and behaviors from more than one superclass.
+
+
+How does encapsulation contribute to data protection in OOP?
+Ans: By restricting access to certain components of an object - Encapsulation restricts access to certain components (attributes and methods) of an object, providing data protection.
+
+What is the purpose of the __init__ method in a Python class?
+Ans: Initializing class variables - The __init__ method is a special method in Python classes used for initializing instance variables.
+
+How can you implement encapsulation in Python?
+Ans: By using private variables and methods - Encapsulation is achieved by using private variables and methods to restrict access to certain components of an object.
+
+What is the purpose of the __str__ method in Python?
+Ans: To convert an object to a string representation - The __str__ method is called when the str() function is used on an object, providing a string representation.
+
+How can you create an abstract class in Python using the abc module?
+Ans: By defining methods with the @abstractmethod decorator - Abstract classes are created by defining methods with the @abstractmethod decorator using the abc module.
+
+What is the purpose of the @property decorator in Python?
+Ans: To create read-only properties - The @property decorator is used to create read-only properties in a class.
+
+How can you achieve method overloading in Python?
+Ans: By using default arguments or *args and **kwargs in a single method - Python does not support traditional method overloading. Instead, method overloading behavior is achieved by using default argument values or variable-length arguments (*args and **kwargs) within a single method to handle different numbers and types of arguments.
+
+In OOP, what is an abstract class?
+Ans: 
+A class that defines abstract methods and may have concrete methods - An abstract class is a class that defines abstract methods, which must be implemented by its subclasses.
+
+
+What is a metaclass in Python?
+Ans: A class for creating classes - A metaclass is a class that defines how other classes should behave.
+
+How does polymorphism contribute to code flexibility in OOP?
+Ans: By providing a single interface for different types - Polymorphism allows a single interface to be used for different types, providing flexibility in handling diverse objects.
+
+In OOP, what is the benefit of using encapsulation?
+Ans: Improved code organization - Encapsulation improves code organization by bundling data and methods into a single unit.
+
+Which function is commonly used in a child class to call the constructor of the parent class in Python?
+Ans: super() - The super() function is used in a child class to access methods and constructors of the parent class without rewriting the code.
+
+What is the primary purpose of abstraction in OOP?
+Ans: simplifying complex systems by modeling classes based on their essential characteristics - bstraction involves simplifying complex systems by modeling classes based on their essential characteristics, ignoring unnecessary details.
+
+Which keyword is used to achieve method overloading in Python?
+Ans: Python does not support method overloading - Python achieves a form of polymorphism, but it does not support traditional method overloading as seen in some other languages. 
+
+What is polymorphism in OOP?
+Ans: Allowing the same method or interface to behave differently for different objects - Polymorphism allows objects of different classes to use the same method or interface with their own specific implementation.
+
+Inheritance in OOP allows a class to:
+Ans: Inherit properties and behaviors from a superclass - Inheritance enables a class to inherit attributes and methods from a superclass, promoting code reuse.
+
+What is the difference between a class variable and an instance variable?
+
+Ans: Class variables are shared among all instances, while instance variables are specific to each instance.
+
+What is encapsulation in OOP?
+aNS: Restricting access to certain components of an object and hiding the implementation details - Encapsulation involves bundling data and methods, and restricting access to internal object details to protect object integrity.
+
+What is an instance variable in a class?
+ans: A variable specific to an instance of a class - An instance variable is specific to each instance of a class and holds unique data for that instance.
+
+What is the primary goal of Object-Oriented Programming (OOP)?
+
+Ans: Code reusability and modularity - OOP aims to improve code organization, reusability, and modularity by structuring code around objects.
+
+What does the __next__() method do in a Python iterator?
+Ans: Returns the next item or raises StopIteration when no items are left - __next__() returns the next item from the iterator and raises StopIteration when no more items are available.
+
+Which of the following statements is true about Python iterators and iterables?
+ans: Iterators implement both __iter__() and __next__() - An iterator implements both __iter__() (returns itself) and __next__() (returns next item or raises StopIteration).
