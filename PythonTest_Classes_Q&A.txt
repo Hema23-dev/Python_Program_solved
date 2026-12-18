@@ -1,0 +1,110 @@
+In Python, what is the purpose of a metaclass?
+Ans: To define the behavior of classes - A metaclass in Python defines the behavior of classes, allowing customization of class creation
+
+What is the purpose of the __str__ and __repr__ methods in a Python class?
+Ans: __str__ is used for creating string representations of instances, while __repr__ is used for debugging. - The __str__ method is used for creating user-friendly string representations, while __repr__ is used for debugging and development.
+
+How can you implement operator overloading for arithmetic operations (+, -, *, /) in a Python class?
+Ans: By defining methods like __add__, __sub__, __mul__, and __truediv__ in the class. - Operator overloading for arithmetic operations in Python is done by defining special methods like add, sub, mul, and truediv in the class. The operator module also provides functions to assist with operator overloading.
+
+Explain the purpose of the __call__ method in a class and provide an example use case.
+Ans: __call__ allows instances of the class to be called as functions. - The __call__ method allows instances of a class to be called as functions, providing a way to customize the behavior of instances when invoked.
+
+
+Consider the following Python code:
+
+class A:
+   def __init__(self, x):
+       self.x = x
+
+class B(A):
+   def __init__(self, x, y):
+       super().__init__(x)
+       self.y = y
+What is the relationship between the A and B classes?
+
+Ans: Inheritance - The B class inherits from the A class, indicating an inheritance relationship.
+
+How can you create a custom exception class in Python?
+
+Ans: By inheriting from the Exception class - Custom exception classes in Python are created by inheriting from the Exception class.
+
+In Python, what is the purpose of the __iter__ method in a class?
+Ans: To make instances of a class iterable in a loop - The __iter__ method is used to make instances of a class iterable in a loop.
+
+How can you access a class-level attribute in Python?
+Ans: Directly using the class name - Class-level attributes in Python are accessed directly using the class name.
+
+Consider the following Python class:
+
+class Book:
+   def __init__(self, title):
+       self.title = title
+
+   def __str__(self):
+       return self.title
+
+How can you get the string representation of a Book instance?
+Ans: book = Book("Python"); str(book) - To get the string representation, use the str function with the instance.
+
+
+Consider the following Python code:
+
+class MyClass:
+   pass
+
+obj = MyClass()
+
+What is the data type of obj?
+Ans: MyClass - obj is an instance of the MyClass class, so its data type is MyClass.
+
+What is a class in Python?
+Ans: A blueprint for creating objects - A class in Python is a blueprint for creating objects.
+
+Consider the following Python code:
+
+class Rectangle:
+   def __init__(self, length, width):
+       self.length = length
+       self.width = width
+
+   def __str__(self):
+       return f"Rectangle (Length: {self.length}, Width: {self.width})"
+
+What is the purpose of the __str__ method in this code?
+Ans: To define the string representation of an instance -  The __str__ method is used to define the string representation of an instance.
+
+In Python, what is the purpose of the super() function in a class?
+Ans: To call a method from the superclass - The super() function in a class is used to call a method from the superclass.
+
+In Python, what is the role of the __dict__ attribute in a class?
+Ans: To store the attributes of a class - The __dict__ attribute in a class is used to store the attributes of the class.
+
+Consider the following Python class:
+
+class Student:
+   count = 0
+
+   def __init__(self, name):
+       self.name = name
+       Student.count += 1
+
+   @classmethod
+   def get_count(cls):
+       return cls.count
+
+
+What is the correct way to get the count of students?
+Ans: Student.get_count() - To get the count of students, use the class method get_count.
+
+In Python, what is the role of the @classmethod decorator?
+Ans: It creates a class method - The @classmethod decorator is used to create a class method in Python.
+
+How do you access a class attribute inside a method?
+Ans: Using the self keyword - Class attributes are accessed inside methods using the self keyword.
+
+How do you define a method in a Python class?
+Ans: By using the def keyword inside the class - A method in a Python class is defined using the def keyword inside the class.
+
+What is an object in Python?
+Ans: An instance of a class - An object in Python is an instance of a class.
