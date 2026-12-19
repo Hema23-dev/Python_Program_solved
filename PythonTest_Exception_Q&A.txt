@@ -1,0 +1,52 @@
+What is an exception in Python?
+Ans: A runtime error -  Exceptions in Python are runtime errors that occur when something goes wrong during the execution of a program.
+
+How can you handle exceptions in Python?
+Ans: Using try-except blocks  - Try-except blocks are used to catch and handle exceptions in Python.
+
+What is the purpose of the finally block in exception handling?
+Ans: To specify the code to be executed regardless of whether an exception occurs or not - The finally block contains code that will be executed no matter what, whether an exception occurs or not.
+
+Which of the following statements is used to raise a custom exception in Python?
+Ans: raise  - The raise statement is used to raise a specific exception manually.
+
+What will be the output of the following code?
+try:
+    res = 10 / 0
+except ZeroDivisionError:
+    res = "Infinity"
+print(res)
+Ans: "Infinity" - The code catches the ZeroDivisionError and assigns "Infinity" to the result variable.
+
+What is the purpose of the else block in exception handling?
+Ans: To specify code that will be executed if no exceptions are raised - The else block contains code that is executed when no exceptions are raised in the try block.
+
+How can you catch multiple exceptions in a single except block?
+Ans: Using a comma-separated list of exceptions - n Python, multiple exceptions can be handled in a single except block by listing them together separated by commas, allowing the same handling logic for all specified exceptions.
+
+What is the purpose of the assert statement in Python exception handling?
+Ans: To check if a given expression is true, otherwise raise an 'AssertionError' - The assert statement raises an 'AssertionError' if the given expression is false.
+
+Will the finally block execute if an exception occurs and is not handled by any except block?
+Ans : It executes after try/except blocks - The finally block always runs after try and except, even if an exception is not handled.
+
+What is the purpose of the with statement in Python exception handling?
+Ans: To simplify resource management using context managers - The with statement is used for efficient resource management using context managers, ensuring proper acquisition and release of resources.
+
+How can you handle uncaught exceptions globally in Python?
+Ans: Using the 'global_exception_handler()' function - Python allows setting a global exception handler via sys.excepthook that catches uncaught exceptions.
+
+In Python, what does the sys.exc_info() function return?
+Ans: A tuple containing the exception type, value, and traceback - `sys.exc_info()` returns a tuple with information about the current exception being handled.
+
+What is the purpose of the raise statement in Python?
+Ans: To raise an arbitrary exception - The raise statement is used to raise a specific exception manually.
+
+What will happen if an exception is raised but not caught in a Python program?
+Ans: The program will terminate abruptly - If an exception is not caught, it leads to an abrupt termination of the program.
+
+How can you re-raise an exception in Python?
+Ans: Using the raise statement without any arguments - The raise statement without any arguments re-raises the last exception.
+
+Which of the following is the correct syntax to catch an exception and store its details in a variable?
+Ans: except Exception as e: - In Python, except Exception as e is used to catch an exception and bind the exception instance to the variable e, allowing access to its details.
