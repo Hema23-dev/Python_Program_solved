@@ -1,0 +1,73 @@
+What is file handling in Python?
+Ans: Reading and writing file - File handling in Python involves reading from and writing to files.
+
+Which function is used to open a file in Python?
+Ans: open() - The open() function is used to open a file in Python.
+
+Which method is used to read the entire content of a file as a string?
+Ans: read() - The read() method reads the entire content of a file as a string.
+
+What is the purpose of the 'rb' mode in file opening?
+Ans:  Read binary - The 'rb' mode is used for reading binary data from a file.
+
+What is the purpose of the 'a' mode in file opening?
+Ans: Append - The 'a' mode is used for appending data to an existing file
+
+How can you read the first five characters of a file in Python?
+Ans: file.read(5) - The read(5) method reads the first five characters of a file.
+
+How do you check whether a file or directory exists in Python?
+Ans: os.path.exists() - os.path.exists() returns True if the given file or directory path exists; otherwise, it returns False
+
+What is the purpose of the 'with' statement in file handling?
+Ans: It automatically closes the file - The 'with' statement is used to ensure that the file is properly closed after it is used.
+
+How do you read a file line by line in Python efficiently?
+Ans: Iterate over the file object (e.g., for line in file:) - Iterating over the file reads one line at a time, making it memory-efficient.
+
+How can you write data to a file without overwriting its existing content?
+Ans: Open the file with mode 'a' and call write() - To append data, open the file in 'a' mode, then use write() to add data.
+
+What is the output of the following code snippet (assuming "data.txt" exists and is readable)?
+with open("data.txt", "r") as file:
+    content = file.read()
+    print(content) 
+
+Ans:  Prints the content of "data.txt" - The code reads the entire file using read() and prints its content.
+
+What does the following code snippet do (if "file.txt" already exists)?
+with open("file.txt", "a") as file:
+    file.write("New data")
+
+Ans: Appends "New data" to "file.txt" - The code appends "New data" to the existing content of "file.txt" using 'a' mode.
+
+What is the purpose of the 'a+' mode in file opening?
+Ans; Append and read (file pointer at end) - Opens the file for both reading and appending, with the file pointer positioned at the end.
+
+Which of the following is the recommended way to safely write "Hello, World!" to a file in Python?
+Ans:  The 'with' statement is used for proper file handling and "w" mode is for writing.
+with open("example.txt", "w") as file:
+file.write("Hello, World!")
+
+Which file mode is used to append data to an existing file without removing old content?
+Ans: "a" - The "a" mode appends new data at the end of the file without deleting existing content.
+
+Which method is used to move the cursor to a specific position in a file?
+Ans: file.seek() - The seek() method is used to move the cursor to a specific position in a file.
+
+What does the 'a+b' mode stand for in file opening?
+Ans: Append and read/write in binary mode - The 'a+b' mode is used for both appending and reading binary data.
+
+How do you copy the content of one file to another in Python?
+Ans: shutil.copyfile() - The shutil.copyfile() function is used to copy the content of one file to another.
+
+What does the following code snippet do?
+import os
+if os.path.exists("file.txt"):
+    os.remove("file.txt")
+
+Ans: Removes "file.txt" only if it exists - os.path.exists() checks whether the file exists and os.remove() deletes the file if it is present.
+
+Which method is used to return the current position of the file cursor?
+Ans: file.tell()  - The tell() method returns the current position of the file cursor.
+    
