@@ -1,0 +1,29 @@
+What is a heap?
+Ans: A data structure that stores data in a binary tree structure - A heap is a binary tree structure that is usually implemented as an array. In Python, heaps are typically used to implement priority queues.
+
+Which of the following is the correct way to create a heap in Python?
+Ans: from heapq import heapify; heapify([1, 2, 3, 4])
+
+What is the time complexity of inserting an element into a heap?
+Ans: O(log n) - The time complexity of inserting an element into a heap is O(log n), where n is the number of elements in the heap.
+
+Which of the following is the correct way to add an element to a heap?
+Ans: from heapq import heappush; heappush(heap, 5) - The heappush function from the heapq module can be used to add an element to a heap.
+
+What is the time complexity of removing the smallest element from a heap?
+Ans: O(log n) - The time complexity of removing the smallest element from a heap is O(log n), where n is the number of elements in the heap.
+
+Which of the following is the correct way to remove the smallest element from a heap?
+Ans: from heapq import heappop; heappop(heap) - The heappop function from the heapq module can be used to remove the smallest element from a heap.
+
+What is the time complexity of finding the smallest element in a heap?
+Ans: O(1) - The smallest element in a heap is always the root element, which can be accessed in constant time.
+
+Which of the following is the correct way to find the smallest element in a heap?
+Ans: heap[0] - The smallest element in a heap is always the root element, which can be accessed using indexing.
+
+How to get the smallest element from a heap without removing it?
+Ans: heap[0] - The Python function used for getting the maximum element from a heap without removing it is heap_peek(heap).
+
+What is the advantage of using a heap over other data structures?
+ans: Faster insertion and removal of elements - The advantage of using a heap over other data structures is faster insertion and removal of elements, due to the balanced binary tree structure and the heap property.
