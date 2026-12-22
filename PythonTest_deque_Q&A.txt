@@ -1,0 +1,34 @@
+What is deque ?
+Ans: A deque with insert/delete defined for both front and rear ends of queue - A deque in data structure is a linear data structure that does not follow the FIFO rule (First in first out) , that is, in a deque data structure, the data can be inserted and deleted from both front and rear ends. However, in a queue, we may only insert and remove data from one end.
+
+Which of the following are types of restricted deques?
+Ans: Input Restricted Deque
+Output Restricted Deque
+
+Output of given code is
+from collections import deque
+queue = deque(['name','age','DOB'])
+print(queue)
+Ans: deque(['name', 'age', 'DOB'])
+
+Deque in Python is implemented using the module
+Ans: collections - Deque (Doubly Ended Queue) in Python is implemented using the module “collections“.
+
+Dequeue can be implemented using 
+Ans: doubly-linked list - The Deque can be implemented using either a circular queue or a doubly-linked list. The circular queue implementation of the deque is the most straightforward approach to implement a double-ended queue.
+
+Dequeue can be applied as
+Ans: Stack and queue  - Applied as both stack and queue, as it supports both operations.
+
+Which is the correct method signature for inserting element 'a' at position 'i' in deque?
+Ans: insert(position, element)
+
+extendleft(iterable) is use for
+ans: this function is used to add multiple values at the left end of the deque. The argument passed is iterable. Order is reversed as a result of left appends - extendleft(iterable) − This function is used to add multiple values at the left end of deque. The argument passed is an iterable. Order is reversed as a result of left appends. reverse() − This function is used to reverse order of deque elements.
+
+Which of the following is true
+Ans: deque provides an O(1) time complexity for append and pop operations
+
+append() function is used for
+Ans: This function is used to insert the value in its argument to the right end of the deque. - The append() method adds an element to the right end (tail) of the deque.
+
