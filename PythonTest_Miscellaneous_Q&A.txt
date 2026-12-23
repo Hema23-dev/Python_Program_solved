@@ -1,0 +1,45 @@
+What is the output of the following program : 
+print("Hello World"[::-1])
+
+Ans: dlroW olleH
+
+Given a function that does not return any value, what value is shown when executed at the shell?
+Ans: None - Python returns the special value None when a function doesn’t explicitly return anything.
+
+Which module in Python supports regular expressions?
+Ans: re - re is a part of the standard library and can be imported using: import re.
+
+What is the output of the following program : 
+print(0.1 + 0.2 == 0.3)
+
+Ans: False - Neither of 0.1, 0.2 and 0.3 can be represented accurately in binary. The round off errors from 0.1 and 0.2 accumulate and hence there is a difference of 5.5511e-17 between (0.1 + 0.2) and 0.3.
+
+Which of the following is not a complex number?
+Ans: k = 2 + 3l - l or L is not valid for complex numbers; it was used for long integers in Python 2.
+
+What does ~~~~~~5 evaluate to?
+Ans: +5 - The bitwise NOT operator (~) inverts all bits, and for any integer x, ~x equals -(x + 1). Applying ~ six times to 5 results in 5.
+1. First ~: \(\sim 5 = -(5 + 1) = -6\)
+2. Second ~: \(\sim (-6) = -(-6 + 1) = 5\)
+3. Third ~: \(\sim 5 = -(5 + 1) = -6\)
+4. Fourth ~: \(\sim (-6) = -(-6 + 1) = 5\)
+5. Fifth ~: \(\sim 5 = -(5 + 1) = -6\)
+6. Sixth ~: \(\sim (-6) = -(-6 + 1) = 5\)
+
+Given a string s = “Welcome”, which of the following code is incorrect?
+Ans: s[1] = ‘r’ - strings are immutable in Python
+
+________ is a simple but incomplete version of a function.
+
+Ans: Stub
+
+To start Python from the command prompt, use the command
+Ans: python
+
+Which of the following is correct about Python?
+Ans: It supports automatic garbage collection. and It can be easily integrated with C, C++, COM, ActiveX, CORBA, and Java
+
+
+
+
+
