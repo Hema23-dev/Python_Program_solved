@@ -1,0 +1,77 @@
+Which of the following is a valid way to comment in Python?
+Ans:  # This is a comment 
+
+What is the result of the following expression in Python: 5 + 2 * 3
+Ans: 11
+Multiply first: 2 * 3 = 6
+Add next: 5 + 6 = 11
+
+What will be the output of the following code snippet?
+a = 5
+b = 2
+print(a // b)
+Ans: 2 - only keeps the whole number part.
+
+What is the output of the following code?
+num1 = "5"
+num2 = 3
+result = num1 * num2
+print(result)
+
+Ans: 555
+
+What is the output of the following code?
+value = 2 + 3 * 4 / 2
+print(value)
+
+Ans: 8.0 - Python follows operator precedence: multiplication and division happen before addition.
+
+So 3 * 4 = 12, 12 / 2 = 6, and 2 + 6 = 8.0
+
+What is the output of the following code?
+x = "5"
+y = "2"
+print(x + y)
+
+Ans: 52
+
+Which of the following statements is true about Python variables?
+Ans: Python variables are case-sensitive.
+
+Which of the following is the correct way to take user input in Python?
+Ans: input()
+
+
+Which of the following is the correct type conversion for converting a floating-point number to an integer in Python
+Ans: int(float_num)
+
+What is the value of result in the following code?
+num = "8"
+result = int(num) + 5
+print(result)
+
+Ans: 13 - The variable num is a string "8". Converting it to an integer with int(num) gives 8, and adding 5 results in 13.
+
+Which of the following is the correct way to round a floating-point number to the nearest integer in Python?
+Ans: round()
+
+What is the result of "10 > 5 and 5 < 3"?
+Ans: False - 10 > 5 is True but 5 < 3 is False, and True and False results in False.
+
+Find the output of the below python code:
+print((4+5)*5**(4-2));
+
+Ans: 225
+
+Find the output of the below python code:
+print(oct(23) + oct(23))
+Ans: 0o270o27
+
+Find the output of the below python code:
+print(~(~2))
+
+Ans: 2 
+
+
+
+
