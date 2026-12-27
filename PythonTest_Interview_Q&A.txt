@@ -130,6 +130,72 @@ Create an object named p1, and print the value of x:
 p1 = MyClass()
 print(p1.x)
 
+What is Python Switch Statement?
+Python introduced structural pattern matching using the match and case keywords, which provides similar functionality.
+
+value = 2
+
+match value:
+    case 1:
+        result = "one"
+    case 2:
+        result = "two"
+    case 3:
+        result = "three"
+    case _:
+        result = "unknown"
+
+print(result)
+
+Ans: two
+
+What is Walrus Operator?
+Walrus Operator allows to assign a value to a variable within an expression. This can be useful when you need to use a value multiple times in a loop, but don't want to repeat the calculation. It is represented by the `:=` syntax and can be used in a variety of contexts including while loops and if statements.
+
+numbers = [1, 2, 3, 4, 5]
+while (n := len(numbers)) > 0:
+    print(numbers.pop())
+
+Ans: 5 4 3 2 1
+
+What are Function Annotations in Python?
+Function Annotation is a feature that allows you to add metadata to function parameters and return values. This way you can specify the input type of the function parameters and the return type of the value the function returns.
+
+What are async and await in Python?
+import asyncio
+
+async def greet():
+    print("Hello")
+
+asyncio.run(greet())
+
+Ans: Hello
+
+What is the difference between Threading and Multiprocessing in Python?
+
+Ans:
+Threading:
+Uses multiple threads
+Shares memory
+Limited by the GIL for CPU-bound tasks
+Multiprocessing
+
+Uses multiple processes:
+Separate memory
+Not limited by the GIL
+Threading is generally preferred for I/O-bound tasks, while multiprocessing is better suited for CPU-bound tasks.
+
+Python Global Interpreter Lock (GIL)?
+Ans:
+Global Interpreter Lock (GIL) is a mechanism used in the CPython interpreter that allows only one thread to execute Python bytecode at a time. This simplifies memory management and makes the interpreter thread-safe.
+
+Python supports multithreading.
+In CPython, only one thread can execute Python bytecode at a time because of the GIL.
+The GIL mainly affects CPU-bound multithreaded programs.
+I/O-bound programs can still benefit from multithreading.
+Multiprocessing can be used to achieve true parallelism across multiple CPU cores.
+
+
 
 
     
