@@ -195,6 +195,29 @@ The GIL mainly affects CPU-bound multithreaded programs.
 I/O-bound programs can still benefit from multithreading.
 Multiprocessing can be used to achieve true parallelism across multiple CPU cores.
 
+What is Decorator?
+A decorator(@) is a function that takes another function and returns a new one with extra behaviour. It's commonly used for logging, timing, authentication and retries.
+
+def greet_decorator(func):
+    def wrapper():
+        print("Good morning!")
+        func()                  # run the original function
+        print("Have a nice day!")
+    return wrapper
+
+@greet_decorator
+def say_name():
+    print("I am Asha")
+
+say_name()
+
+Output:
+Good morning!
+I am Asha
+Have a nice day!
+
+say_name() → wrapper() → Good morning → original say_name → Have a nice day
+
 
 
 
