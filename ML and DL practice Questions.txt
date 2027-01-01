@@ -1,0 +1,45 @@
+1. What is regularisation technique?
+
+2. What is Drawbacks of overfitting?
+
+3. What is Decorators?
+Decorators is a design pattern that lets you add new behaviour to an existing function or class without modifying its original source code.
+
+def make_uppercase(func):
+    def wrapper():
+        result = func()
+        return result.upper()
+    return wrapper
+
+@make_uppercase
+def greet():
+    return "hello, welcome to python!"
+
+print(greet())
+
+Output:
+-------
+HELLO, WELCOME TO PYTHON!
+
+STEPS:
+------
+1. greet() originally returns "hello, welcome to python!" in lowercase.
+2. @make_uppercase intercepts greet(), runs it inside wrapper(), converts the returned string with .upper(), and sends back the modified result.
+3. The original greet() function stays clean and untouched.
+
+4. What is unsupervised learning and its model technique?
+5. What is clustering?
+6. What is Imbalance dataset?
+7. What is Epoch , dropouts?
+8. What is Finetuning in deep learning?
+9. What is Batch Normalization?
+10. What is Bagging and Boosting technique and why it is used?
+
+11. What is Activation function and why it is needed?
+Activation function learns complex pattern from the data and it triggers the neuron based upon the problem statement. It introduces non-linearity into neural network. Without this the multi layer neural network act linearly and will not be able to solve complex problems.
+
+12. What is encapsulation in oops python?
+Building data and methods into single unit (class) and restricting direct access it internal state.Using naming conventions like protected and private attributes.
+Example: Like handling passwords and customer id for the customer account where this will be protected and will not be shown to others.
+
+
