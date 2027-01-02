@@ -1,6 +1,20 @@
 1. What is regularisation technique?
+Answer:
+"Regularisation is a technique to reduce overfitting. It adds a penalty on large weights, so the model learns general patterns instead of noise in the training data.
+
+For example, in house price prediction, I might use features like area, number of bedrooms, location and door colour. Without regularisation, the model may give door colour a large weight just by chance in the training data. It then predicts poorly for new houses.
+
+With L1 (Lasso), the weight of a useless feature like door colour can become exactly zero, which removes it. With L2 (Ridge), all weights are shrunk, so no single feature dominates.
+
+I choose the regularisation strength using cross-validation."
+
+Easy way to remember:
+
+L1 removes features that aren't useful.
+L2 reduces the size of all weights.
 
 2. What is Drawbacks of overfitting?
+An overfitted model memorises the training data instead of learning general patterns, so it fails on unseen data. I detect it by comparing training and validation performance, and reduce it using regularisation, more data, cross-validation or a simpler model."
 
 3. What is Decorators?
 Decorators is a design pattern that lets you add new behaviour to an existing function or class without modifying its original source code.
