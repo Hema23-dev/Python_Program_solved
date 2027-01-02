@@ -56,4 +56,8 @@ Activation function learns complex pattern from the data and it triggers the neu
 Building data and methods into single unit (class) and restricting direct access it internal state.Using naming conventions like protected and private attributes.
 Example: Like handling passwords and customer id for the customer account where this will be protected and will not be shown to others.
 
+13. What is underfitting?
+"To fix underfitting, I give the model more ability to learn, by using better features, a more complex model, less regularisation or longer training."
+Example: in house price prediction, using only area gives poor results. Adding location, number of bedrooms and age of the house helps the model learn much better.
+
 
